@@ -1,0 +1,100 @@
+INFO     BASE_PAGE:base_page.py:19  Opening the url "AppRoute.REGISTRATION"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=registration-form-email-input" at index "0"
+INFO     INPUT:input.py:22 Filling input "Email" with value "user.name@gmail.com"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=registration-form-username-input" at index "0"
+INFO     INPUT:input.py:22 Filling input "Username" with value "username"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=registration-form-password-input" at index "0"
+INFO     INPUT:input.py:22 Filling input "Password" with value "password"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=registration-page-registration-button" at index "0"
+INFO     BUTTON:button.py:21 Checking that button "Registration" is enabled
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=registration-page-registration-button" at index "0"
+INFO     BASE_ELEMENT:base_element.py:32 Clicking button "Registration"
+INFO     BASE_PAGE:base_page.py:19  Opening the url "AppRoute.CREATE_COURSE"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-title-input" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that input "Title" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-title-input" at index "0"
+INFO     INPUT:input.py:30 Checking input "Title" has value ""
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-estimated-time-input" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that input "Estimated time" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-estimated-time-input" at index "0"
+INFO     INPUT:input.py:30 Checking input "Estimated time" has value ""
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-description-input" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that textarea "Description" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-description-input" at index "0"
+INFO     TEXTAREA:textarea.py:30 Checking that textarea "Description" has value ""
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-max-score-input" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that input "Max score" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-max-score-input" at index "0"
+INFO     INPUT:input.py:30 Checking input "Max score" has value "0"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-min-score-input" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that input "Min score" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-min-score-input" at index "0"
+INFO     INPUT:input.py:30 Checking input "Min score" has value "0"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-title-input" at index "0"
+INFO     INPUT:input.py:22 Filling input "Title" with value "Playwright"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-estimated-time-input" at index "0"
+INFO     INPUT:input.py:22 Filling input "Estimated time" with value "2 weeks"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-description-input" at index "0"
+INFO     TEXTAREA:textarea.py:22 Fill textarea "Description" with value "Playwright"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-max-score-input" at index "0"
+INFO     INPUT:input.py:22 Filling input "Max score" with value "100"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-min-score-input" at index "0"
+INFO     INPUT:input.py:22 Filling input "Min score" with value "10"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-preview-image-upload-widget-input" at index "0"
+INFO     FILE_INPUT:file_input.py:18 Set file testdata/files/image.png to the file input "Upload file"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-toolbar-create-course-button" at index "0"
+INFO     BASE_ELEMENT:base_element.py:32 Clicking button "Create course"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-preview-image" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that image "Preview" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-widget-title-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that text "Title" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-widget-title-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:48 Checking that text "Title" has text Playwright
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-max-score-info-row-view-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that text "Max score" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-max-score-info-row-view-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:48 Checking that text "Max score" has text Max score: 100
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-min-score-info-row-view-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that text "Min score" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-min-score-info-row-view-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:48 Checking that text "Min score" has text Min score: 10
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-estimated-time-info-row-view-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that text "Estimated time" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-estimated-time-info-row-view-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:48 Checking that text "Estimated time" has text Estimated time: 2 weeks
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-view-menu-button" at index "0"
+INFO     BASE_ELEMENT:base_element.py:32 Clicking button "Menu"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-view-edit-menu-item" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that button "Edit" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-view-edit-menu-item" at index "0"
+INFO     BASE_ELEMENT:base_element.py:32 Clicking button "Edit"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-title-input" at index "0"
+INFO     INPUT:input.py:22 Filling input "Title" with value "Edited"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-estimated-time-input" at index "0"
+INFO     INPUT:input.py:22 Filling input "Estimated time" with value "Edited"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-description-input" at index "0"
+INFO     TEXTAREA:textarea.py:22 Fill textarea "Description" with value "Edited"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-max-score-input" at index "0"
+INFO     INPUT:input.py:22 Filling input "Max score" with value "300"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-form-min-score-input" at index "0"
+INFO     INPUT:input.py:22 Filling input "Min score" with value "30"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=create-course-toolbar-create-course-button" at index "0"
+INFO     BASE_ELEMENT:base_element.py:32 Clicking button "Create course"
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-preview-image" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that image "Preview" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-widget-title-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that text "Title" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-widget-title-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:48 Checking that text "Title" has text Edited
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-max-score-info-row-view-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that text "Max score" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-max-score-info-row-view-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:48 Checking that text "Max score" has text Max score: 300
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-min-score-info-row-view-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that text "Min score" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-min-score-info-row-view-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:48 Checking that text "Min score" has text Min score: 30
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-estimated-time-info-row-view-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:40 Checking that text "Estimated time" is visible
+INFO     BASE_ELEMENT:base_element.py:24 Getting locator with "data-testid=course-estimated-time-info-row-view-text" at index "0"
+INFO     BASE_ELEMENT:base_element.py:48 Checking that text "Estimated time" has text Estimated time: Edited
